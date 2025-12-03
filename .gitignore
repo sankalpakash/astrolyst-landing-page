@@ -1,0 +1,21 @@
+# Large files
+*.pptx
+*.mp4
+*.webm
+*.pdf
+*.zip
+*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak
